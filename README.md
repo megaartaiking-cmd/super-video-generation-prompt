@@ -1,4 +1,6 @@
-# Super Video Generation Prompt
+# 🎬 Super Video Generation Prompt
+
+![Free AI Prompt](https://img.shields.io/badge/Free-AI%20Prompt-blue) [![Agensi.io](https://img.shields.io/badge/Agensi.io-Free%20AI%20Skills-purple)](https://www.agensi.io)
 
 A single copy-paste prompt that turns Meta Muse AI into a professional long-video director — with locked characters, no continuity breaks, no black frames, and no wasted clips. Works for Bollywood, Hollywood, anime, cartoon, Indian, and Pakistani productions.
 
@@ -156,3 +158,14 @@ Ask Muse to report every line before you accept the final video.
 ## Honest limits
 
 This prompt removes the common causes of failure — vague character descriptions, clips started from scratch, unplanned stories, and unchecked delivery. It cannot guarantee zero errors: a generator can still produce a flawed clip. The protection is the workflow — lock first, chain every clip from the last frame, verify frames and audio, and regenerate only the broken part. Used that way, long videos stay consistent and rework stays small.
+
+
+## 🔑 Keywords
+
+super video generation prompt, ai video prompt, meta muse ai, character consistency, viral video, youtube shorts, reels, tiktok, bollywood, hollywood, anime, google flow, veo, video director prompt
+
+## 🔗 More by MegaArtAiKing
+
+Free AI skills on [Agensi.io](https://www.agensi.io) and GitHub: [Universal Brain](https://github.com/megaartaiking-cmd/universal-ai-upgrade), [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine), [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer), [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation), [Code Debugger](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer), and more at https://github.com/megaartaiking-cmd
+
+⭐ Star this repo if it helps you.
